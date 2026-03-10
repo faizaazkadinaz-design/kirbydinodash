@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kirby Dino Dash</title>
+    <link rel="icon" type="image/png" href="assets/kirbyicon.png">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div id="login-container">
+        <h1>KIRBY DINO DASH</h1>
+        <div class="login-box">
+            <input type="text" id="access-code" placeholder="enter the password!">
+            <button id="login-btn">START GAME</button>
+        </div>
+    </div>
+
+    <div id="game-container" class="hidden">
+        <div id="score-board">SCORE: <span id="score">0</span></div>
+        <canvas id="gameCanvas" width="800" height="400"></canvas>
+        
+        <div id="game-over-screen" class="hidden">
+            <h2>GAME OVER</h2>
+            <button id="restart-btn">TRY AGAIN!</button>
+        </div>
+    </div>
+...
+    </div> <div id="watermark">faizakirby</div>
+
+    <audio id="bg-music" loop>
+    <source src="assets/24_Melody_Town.mp3" type="audio/mpeg">
+</audio>
+
+    <script src="game.js"></script>
+</body>
+</html>
